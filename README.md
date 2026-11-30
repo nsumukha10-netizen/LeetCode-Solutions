@@ -64,6 +64,7 @@ My LeetCode DSA Practice
 | [0015-3sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
+| [0039-combination-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0039-combination-sum/) | Medium |
 | [0049-group-anagrams](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0078-subsets](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
@@ -229,6 +230,7 @@ My LeetCode DSA Practice
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0039-combination-sum/) | Medium |
 | [0078-subsets](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
