@@ -61,6 +61,7 @@ My LeetCode DSA Practice
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -108,6 +109,7 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
