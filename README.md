@@ -45,6 +45,7 @@ My LeetCode DSA Practice
 | [0020-valid-parentheses](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0143-reorder-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0143-reorder-list/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0155-min-stack](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -118,6 +119,7 @@ My LeetCode DSA Practice
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0155-min-stack](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0232-implement-queue-using-stacks](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Queue
 | Problem Name | Difficulty |
