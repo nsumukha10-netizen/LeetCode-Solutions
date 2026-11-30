@@ -50,6 +50,7 @@ My LeetCode DSA Practice
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -81,4 +82,8 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
