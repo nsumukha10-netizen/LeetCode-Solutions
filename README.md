@@ -27,6 +27,7 @@ My LeetCode DSA Practice
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
@@ -41,6 +42,7 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
+| [0011-container-with-most-water](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0049-group-anagrams](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
@@ -72,4 +74,8 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
