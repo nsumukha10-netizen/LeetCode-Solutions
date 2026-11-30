@@ -44,6 +44,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0143-reorder-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0143-reorder-list/) | Medium |
+| [0232-implement-queue-using-stacks](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -112,4 +113,12 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
 <!---LeetCode Topics End-->
