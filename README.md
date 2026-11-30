@@ -25,6 +25,7 @@ My LeetCode DSA Practice
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -71,6 +72,7 @@ My LeetCode DSA Practice
 | [0049-group-anagrams](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0125-valid-palindrome](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -93,6 +95,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Binary Search
