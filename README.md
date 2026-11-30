@@ -53,6 +53,7 @@ My LeetCode DSA Practice
 | [0001-two-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
+| [0035-search-insert-position](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0049-group-anagrams](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -108,6 +109,7 @@ My LeetCode DSA Practice
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0035-search-insert-position](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 ## Prefix Sum
