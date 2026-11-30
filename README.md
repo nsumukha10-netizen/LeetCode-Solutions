@@ -147,6 +147,7 @@ My LeetCode DSA Practice
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 ## Interactive
 | Problem Name | Difficulty |
@@ -203,4 +204,12 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
