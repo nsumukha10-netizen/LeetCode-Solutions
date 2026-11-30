@@ -111,6 +111,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0035-search-insert-position](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0035-search-insert-position/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -133,4 +134,8 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
