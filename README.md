@@ -10,6 +10,7 @@ My LeetCode DSA Practice
 | [0021-merge-two-sorted-lists](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0061-rotate-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
+| [0086-partition-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0086-partition-list/) | Medium |
 | [0138-copy-list-with-random-pointer](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0138-copy-list-with-random-pointer/) | Medium |
 | [0141-linked-list-cycle](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
 | [0143-reorder-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0143-reorder-list/) | Medium |
@@ -44,6 +45,7 @@ My LeetCode DSA Practice
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0061-rotate-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0061-rotate-list/) | Medium |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
+| [0086-partition-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0086-partition-list/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
