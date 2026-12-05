@@ -175,11 +175,13 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
@@ -188,6 +190,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0226-invert-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
@@ -197,6 +200,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0199-binary-tree-right-side-view](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0226-invert-binary-tree](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
