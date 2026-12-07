@@ -174,6 +174,7 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0002-add-two-numbers/) | Medium |
+| [0009-palindrome-number](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0009-palindrome-number/) | Easy |
 | [0070-climbing-stairs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0070-climbing-stairs/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 ## Interactive
