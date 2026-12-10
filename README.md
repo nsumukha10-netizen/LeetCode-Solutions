@@ -99,6 +99,7 @@ My LeetCode DSA Practice
 | [0674-longest-continuous-increasing-subsequence](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
 | [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
