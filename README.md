@@ -120,6 +120,7 @@ My LeetCode DSA Practice
 | [0387-first-unique-character-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
+| [1108-defanging-an-ip-address](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
