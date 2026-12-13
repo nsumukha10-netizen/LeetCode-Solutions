@@ -125,6 +125,7 @@ My LeetCode DSA Practice
 | [0709-to-lower-case](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
