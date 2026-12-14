@@ -122,6 +122,7 @@ My LeetCode DSA Practice
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
+| [0434-number-of-segments-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0434-number-of-segments-in-a-string/) | Easy |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0709-to-lower-case](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
