@@ -103,6 +103,7 @@ My LeetCode DSA Practice
 | [0674-longest-continuous-increasing-subsequence](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
 | [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -194,6 +195,7 @@ My LeetCode DSA Practice
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0342-power-of-four](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0367-valid-perfect-square/) | Easy |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
