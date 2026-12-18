@@ -44,6 +44,7 @@ My LeetCode DSA Practice
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
@@ -117,6 +118,7 @@ My LeetCode DSA Practice
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +128,7 @@ My LeetCode DSA Practice
 | [0125-valid-palindrome](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
+| [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0392-is-subsequence](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0434-number-of-segments-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0434-number-of-segments-in-a-string/) | Easy |
@@ -308,6 +311,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0078-subsets](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0342-power-of-four](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
+| [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
