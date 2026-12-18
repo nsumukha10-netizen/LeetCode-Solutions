@@ -109,6 +109,7 @@ My LeetCode DSA Practice
 | [0875-koko-eating-bananas](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -204,6 +205,7 @@ My LeetCode DSA Practice
 | [0342-power-of-four](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0367-valid-perfect-square](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0367-valid-perfect-square/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
