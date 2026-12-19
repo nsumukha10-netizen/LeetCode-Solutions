@@ -43,6 +43,7 @@ My LeetCode DSA Practice
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -65,6 +66,7 @@ My LeetCode DSA Practice
 | [0160-intersection-of-two-linked-lists](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0392-is-subsequence](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0392-is-subsequence/) | Easy |
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
@@ -103,6 +105,7 @@ My LeetCode DSA Practice
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0283-move-zeroes](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0322-coin-change](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0322-coin-change/) | Medium |
+| [0349-intersection-of-two-arrays](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0674-longest-continuous-increasing-subsequence/) | Easy |
@@ -120,6 +123,7 @@ My LeetCode DSA Practice
 | [0169-majority-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -175,6 +179,7 @@ My LeetCode DSA Practice
 | [0162-find-peak-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0278-first-bad-version](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
+| [0349-intersection-of-two-arrays](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0367-valid-perfect-square](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0367-valid-perfect-square/) | Easy |
 | [0704-binary-search](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
