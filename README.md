@@ -97,6 +97,7 @@ My LeetCode DSA Practice
 | [0074-search-a-2d-matrix](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0078-subsets](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0088-merge-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0088-merge-sorted-array/) | Easy |
+| [0136-single-number](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0150-evaluate-reverse-polish-notation](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0162-find-peak-element](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
@@ -337,6 +338,7 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0078-subsets/) | Medium |
+| [0136-single-number](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0136-single-number/) | Easy |
 | [0342-power-of-four](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0342-power-of-four/) | Easy |
 | [0389-find-the-difference](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0645-set-mismatch](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
