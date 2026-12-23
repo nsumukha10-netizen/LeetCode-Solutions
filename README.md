@@ -119,6 +119,7 @@ My LeetCode DSA Practice
 | [0744-find-smallest-letter-greater-than-target](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1095-find-in-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
@@ -196,6 +197,7 @@ My LeetCode DSA Practice
 | [0744-find-smallest-letter-greater-than-target](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0875-koko-eating-bananas/) | Medium |
+| [1095-find-in-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1095-find-in-mountain-array/) | Hard |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -230,6 +232,7 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0278-first-bad-version/) | Easy |
+| [1095-find-in-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1095-find-in-mountain-array/) | Hard |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -362,4 +365,5 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1095-find-in-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1095-find-in-mountain-array/) | Hard |
 <!---LeetCode Topics End-->
