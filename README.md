@@ -122,6 +122,7 @@ My LeetCode DSA Practice
 | [1095-find-in-mountain-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1095-find-in-mountain-array/) | Hard |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
+| [1672-richest-customer-wealth](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -302,6 +303,7 @@ My LeetCode DSA Practice
 | ------- | ------- |
 | [0074-search-a-2d-matrix](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
 | [0200-number-of-islands](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0200-number-of-islands/) | Medium |
+| [1672-richest-customer-wealth](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
