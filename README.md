@@ -51,6 +51,7 @@ My LeetCode DSA Practice
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0645-set-mismatch](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0771-jewels-and-stones](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -126,6 +127,7 @@ My LeetCode DSA Practice
 | [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -140,6 +142,7 @@ My LeetCode DSA Practice
 | [0628-maximum-product-of-three-numbers](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [0645-set-mismatch](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0912-sort-an-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0912-sort-an-array/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -407,4 +410,8 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0239-sliding-window-maximum](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0239-sliding-window-maximum/) | Hard |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 <!---LeetCode Topics End-->
