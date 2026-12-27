@@ -163,6 +163,7 @@ My LeetCode DSA Practice
 | [0771-jewels-and-stones](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -240,6 +241,7 @@ My LeetCode DSA Practice
 | [0628-maximum-product-of-three-numbers](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -414,4 +416,5 @@ My LeetCode DSA Practice
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
