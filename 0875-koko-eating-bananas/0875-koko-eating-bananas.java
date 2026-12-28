@@ -1,33 +1,31 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        int low = 1;
-        int high = 0;
+       int start=1;
+       int end=0;
+       int i;
+      
+       for(i=0;i<piles.length;i++){
+         end=Math.max(end,piles[i]);
+       }
 
-        // Find maximum pile
-        for (int pile : piles) {
-            high = Math.max(high, pile);
-        }
+      
+       int ans=end;
+       while(start<=end){
+          int mid=(start+end)/2;
 
-        // Binary Search
-        while (low < high) {
-
-            int mid = low + (high - low) / 2;
-
-            int hours = 0;
-
-            // Calculate total hours
-            for (int pile : piles) {
-                hours += (pile + mid - 1) / mid;
-            }
-
-            if (hours <= h) {
-                high = mid;
-            } 
-            else {
-                low = mid + 1;
-            }
-        }
-
-        return low; 
+          long  total=0;
+          for(i=0;i<piles.length;i++){
+            total+=(piles[i]+(long)mid-1)/mid;
+          }
+          if(total<=h){
+               ans=mid;
+               end=mid-1;
+          }
+          else
+          {
+            start=mid+1;
+          }
+       }
+       return ans;
     }
 }
