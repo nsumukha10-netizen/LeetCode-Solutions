@@ -131,6 +131,7 @@ My LeetCode DSA Practice
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1470-shuffle-the-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1470-shuffle-the-array/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1929-concatenation-of-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -427,6 +428,7 @@ My LeetCode DSA Practice
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1929-concatenation-of-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Monotonic Stack
