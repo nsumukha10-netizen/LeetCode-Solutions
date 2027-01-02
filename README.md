@@ -52,6 +52,7 @@ My LeetCode DSA Practice
 | [0567-permutation-in-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
 | [0645-set-mismatch](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0771-jewels-and-stones](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -171,6 +172,7 @@ My LeetCode DSA Practice
 | [0709-to-lower-case](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0709-to-lower-case/) | Easy |
 | [0771-jewels-and-stones](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/0771-jewels-and-stones/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [3894-traffic-signal-color](https://github.com/nsumukha10-netizen/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Divide and Conquer
